@@ -1,0 +1,48 @@
+
+  Session 9 and 10 self-check
+  --------------------------------------------------------------------
+  [  ok  ] total_runs
+  [  ok  ] count_boundaries (fours)
+  [  ok  ] count_boundaries (sixes)
+  [  ok  ] balls_faced
+  [  ok  ] strike_rate
+  [  ok  ] highest_bonus (106)
+  [  ok  ] highest_bonus (50)   <- a 50 collects 16 and not 24
+  [  ok  ] highest_bonus (29)
+  [  ok  ] innings_worm (last value)
+  [  ok  ] innings_worm (length)
+  [  ok  ] is_duck (RR Rossouw, BAT)
+  [  ok  ] is_duck (AS Joseph, BOWL)   <- a bowler's duck is free
+  [  ok  ] batting_points (I1 Sahibzada Farhan)
+  [  ok  ] batting_points (I2 Shamyl Hussain)
+  [  ok  ] batting_points (I3 Irfan Khan)
+  [  ok  ] batting_points (I4 RR Rossouw)
+  [  ok  ] batting_points (I5 AS Joseph)
+  [  ok  ] overs_bowled (S1)
+  [  ok  ] economy (S1)
+  [  ok  ] maiden_overs (S1 Shaheen Shah Afridi)
+  [  ok  ] bowling_points (S1 Shaheen Shah Afridi)
+  [  ok  ] overs_bowled (S2)
+  [  ok  ] economy (S2)
+  [  ok  ] maiden_overs (S2 Abrar Ahmed)
+  [  ok  ] bowling_points (S2 Abrar Ahmed)
+  [  ok  ] overs_bowled (S3)
+  [  ok  ] economy (S3)
+  [  ok  ] maiden_overs (S3 Shadab Khan)
+  [  ok  ] bowling_points (S3 Shadab Khan)
+  [  ok  ] overs_bowled (S4)
+  [  ok  ] economy (S4)
+  [  ok  ] maiden_overs (S4 A Zampa)
+  [  ok  ] bowling_points (S4 A Zampa)
+  [  ok  ] fielding_points (2 catches, 1 run out)
+  [  ok  ] score_match (matches 5-9)   <- all 108 players correct
+  [  ok  ] team_season_points (Ayesha)
+  [  ok  ] team_season_points (Bilal)
+  [  ok  ] team_season_points (Hamza)
+  [  ok  ] team_season_points (Zainab)
+  [  ok  ] team_season_points (Usman)
+  [  ok  ] team_season_points (Fatima)
+  [  ok  ] team_season_points (Hira)
+  --------------------------------------------------------------------
+  42 right, 0 wrong, 0 not written yet, out of 42
+
